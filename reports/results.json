@@ -1,0 +1,262 @@
+{
+  "dataset": {
+    "rows": 73313,
+    "first": "2022-01-01",
+    "last": "2026-09-01",
+    "months": 57,
+    "countries": 149,
+    "districts": 41,
+    "customs_records": 1982573,
+    "value_bn": 66.9489
+  },
+  "break_even": [
+    {
+      "product": "Headsets",
+      "value_per_unit": 40.0341,
+      "kg_per_unit": 0.3571,
+      "value_per_kg": 105.8906,
+      "extra_cost_per_unit": 2.5633,
+      "premium": 0.064,
+      "p_lost_sale": 0.0699,
+      "p_low": 0.062,
+      "p_high": 0.1035,
+      "air_share": 0.3375,
+      "co2_air": 4.2205,
+      "co2_sea": 0.0806
+    },
+    {
+      "product": "Mice",
+      "value_per_unit": 16.7742,
+      "kg_per_unit": 0.1986,
+      "value_per_kg": 83.3132,
+      "extra_cost_per_unit": 1.3651,
+      "premium": 0.0814,
+      "p_lost_sale": 0.0911,
+      "p_low": 0.0842,
+      "p_high": 0.1053,
+      "air_share": 0.1931,
+      "co2_air": 2.3465,
+      "co2_sea": 0.0448
+    },
+    {
+      "product": "Webcams",
+      "value_per_unit": 59.9838,
+      "kg_per_unit": 0.933,
+      "value_per_kg": 65.4838,
+      "extra_cost_per_unit": 6.2105,
+      "premium": 0.1035,
+      "p_lost_sale": 0.1182,
+      "p_low": 0.1114,
+      "p_high": 0.1306,
+      "air_share": 0.1468,
+      "co2_air": 11.0263,
+      "co2_sea": 0.2106
+    },
+    {
+      "product": "Microphones",
+      "value_per_unit": 12.8314,
+      "kg_per_unit": 0.2839,
+      "value_per_kg": 45.0852,
+      "extra_cost_per_unit": 1.9296,
+      "premium": 0.1504,
+      "p_lost_sale": 0.1754,
+      "p_low": 0.1613,
+      "p_high": 0.2101,
+      "air_share": 0.0139,
+      "co2_air": 3.3548,
+      "co2_sea": 0.0641
+    },
+    {
+      "product": "Keyboards",
+      "value_per_unit": 26.1429,
+      "kg_per_unit": 0.9787,
+      "value_per_kg": 26.8437,
+      "extra_cost_per_unit": 6.603,
+      "premium": 0.2526,
+      "p_lost_sale": 0.3003,
+      "p_low": 0.2525,
+      "p_high": 0.3603,
+      "air_share": 0.0973,
+      "co2_air": 11.5663,
+      "co2_sea": 0.2209
+    },
+    {
+      "product": "Single-driver speakers",
+      "value_per_unit": 19.448,
+      "kg_per_unit": 0.8802,
+      "value_per_kg": 23.432,
+      "extra_cost_per_unit": 5.6272,
+      "premium": 0.2893,
+      "p_lost_sale": 0.3453,
+      "p_low": 0.3224,
+      "p_high": 0.4014,
+      "air_share": 0.0192,
+      "co2_air": 10.402,
+      "co2_sea": 0.1986
+    },
+    {
+      "product": "Multi-driver speakers",
+      "value_per_unit": 61.0589,
+      "kg_per_unit": 2.6917,
+      "value_per_kg": 20.352,
+      "extra_cost_per_unit": 20.341,
+      "premium": 0.3331,
+      "p_lost_sale": 0.3988,
+      "p_low": 0.3444,
+      "p_high": 0.4103,
+      "air_share": 0.0145,
+      "co2_air": 31.8107,
+      "co2_sea": 0.6075
+    }
+  ],
+  "moved_line": {
+    "rate_paid": 4.4342,
+    "rate_now": 7.08,
+    "line_then": 41.3418,
+    "line_now": 67.8,
+    "flown_t": 27456.574,
+    "below_then_t": 2632.477,
+    "below_now_t": 4967.427,
+    "extra_bill_below_now_usd": 33679155.06,
+    "by_product": [
+      {
+        "product": "Headsets",
+        "flown_t": 18148.464,
+        "below_old_t": 1084.446,
+        "below_new_t": 2307.519
+      },
+      {
+        "product": "Keyboards",
+        "flown_t": 2219.666,
+        "below_old_t": 220.945,
+        "below_new_t": 423.44
+      },
+      {
+        "product": "Mice",
+        "flown_t": 1822.871,
+        "below_old_t": 50.918,
+        "below_new_t": 245.077
+      },
+      {
+        "product": "Microphones",
+        "flown_t": 378.682,
+        "below_old_t": 116.058,
+        "below_new_t": 285.069
+      },
+      {
+        "product": "Multi-driver speakers",
+        "flown_t": 1078.32,
+        "below_old_t": 863.98,
+        "below_new_t": 1008.765
+      },
+      {
+        "product": "Single-driver speakers",
+        "flown_t": 596.056,
+        "below_old_t": 294.257,
+        "below_new_t": 532.509
+      },
+      {
+        "product": "Webcams",
+        "flown_t": 3212.515,
+        "below_old_t": 1.873,
+        "below_new_t": 165.048
+      }
+    ]
+  },
+  "sorting": {
+    "lanes": 34,
+    "spearman": 0.8023
+  },
+  "tariff_pause": {
+    "headsets_pp": 0.0844,
+    "webcams_pp": 0.0608,
+    "mice_pp": -0.0209,
+    "gap_pp": 0.0935,
+    "other_windows": 23,
+    "as_large": 0
+  },
+  "cleaning_sensitivity": [
+    {
+      "cutoff_usd_per_kg": 0.5,
+      "below_line_then": 0.109,
+      "below_line_now": 0.2069,
+      "pause_gap_pp": 0.1813,
+      "other_windows_as_large": 0
+    },
+    {
+      "cutoff_usd_per_kg": 1.0,
+      "below_line_then": 0.0959,
+      "below_line_now": 0.1809,
+      "pause_gap_pp": 0.0935,
+      "other_windows_as_large": 0
+    },
+    {
+      "cutoff_usd_per_kg": 1.5,
+      "below_line_then": 0.0829,
+      "below_line_now": 0.1591,
+      "pause_gap_pp": 0.0806,
+      "other_windows_as_large": 0
+    },
+    {
+      "cutoff_usd_per_kg": 2.0,
+      "below_line_then": 0.0824,
+      "below_line_now": 0.1364,
+      "pause_gap_pp": 0.0713,
+      "other_windows_as_large": 1
+    }
+  ],
+  "forecast": {
+    "forecasts": 677,
+    "lanes": 34,
+    "model_mae_pp": 7.705,
+    "last_value_mae_pp": 8.86,
+    "avg_3m_mae_pp": 8.2286,
+    "avg_12m_mae_pp": 8.0416,
+    "last_year_mae_pp": 10.5009
+  },
+  "traps": {
+    "china_keyboards_jan_sep": {
+      "2022": {
+        "units_m": 51.3576,
+        "tonnes": 44514.15,
+        "value_per_kg": 22.6201
+      },
+      "2023": {
+        "units_m": 40.9922,
+        "tonnes": 56210.968,
+        "value_per_kg": 13.1303
+      },
+      "2024": {
+        "units_m": 46.6011,
+        "tonnes": 64047.286,
+        "value_per_kg": 14.3434
+      },
+      "2025": {
+        "units_m": 37.2598,
+        "tonnes": 62617.45,
+        "value_per_kg": 7.4951
+      },
+      "2026": {
+        "units_m": 190.8928,
+        "tonnes": 335612.32,
+        "value_per_kg": 2.1192
+      }
+    },
+    "china_keyboards_flagged_share": {
+      "2022": 0.0082,
+      "2023": 0.1401,
+      "2024": 0.043,
+      "2025": 0.7368,
+      "2026": 0.9673
+    },
+    "impossible_weight_rows": 358,
+    "impossible_weight_t": 20536.855,
+    "phantom_air_t": 49247.011,
+    "phantom_air_share": 0.2352,
+    "philadelphia_headsets": {
+      "tonnes": 11469.264,
+      "air_rate": 0.7523,
+      "value_per_kg": 22.9879
+    }
+  }
+}

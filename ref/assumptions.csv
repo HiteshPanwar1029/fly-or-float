@@ -1,0 +1,10 @@
+name,value,unit,source
+air_rate,7.08,USD per kg,"Transpacific headhaul air rate, early November 2026, Transport Intelligence via PortCalls Asia: https://portcalls.com/air-freight-rates-climb-8-7-in-q4-2026-on-tight-capacity/"
+sea_rate,0.30,USD per kg,"Rounded from declared ocean charges in this dataset. Census charges lag spot rates, so treat as an input"
+gross_margin,0.45,share of sales,"Logitech non-GAAP gross margin, first half of fiscal 2027 (about 45%): https://s25.q4cdn.com/933964201/files/content_files/Logitech-Q2-FY27-Earnings-Transcript-md.pdf"
+days_saved,25,days,"Assumption. Air about 1 week door to door, ocean about 4 to 5 weeks"
+carrying_rate,0.10,per year,"Assumption. Cost of holding stock"
+air_km,13140,km,Great-circle distance Ho Chi Minh City to Los Angeles
+sea_km,14000,km,"Approximate sailing distance, southern Vietnam to Los Angeles"
+air_co2,0.89939,kg CO2e per tonne-km,"UK DESNZ 2026 factors, freight flights, long-haul, with radiative forcing: https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026"
+sea_co2,0.01612,kg CO2e per tonne-km,"UK DESNZ 2026 factors, container ship, average: same publication"
